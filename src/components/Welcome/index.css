@@ -1,0 +1,19 @@
+.bgcontainer {
+  background-color: black;
+  padding: 5px;
+  text-align: center;
+  font-family: 'bree-serief';
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-size: cover;
+  height: 100vh;
+}
+.heading {
+  color: #f0bb03;
+  font-family: 'bree-serief';
+}
+.para{
+  color:#ffffff;
+}
